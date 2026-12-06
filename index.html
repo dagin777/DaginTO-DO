@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TO-DO List</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <div id="wrapper">
+        <div id="padding">
+            <div id="TO-DOGUI">
+                <h1 id="title">Tasks</h1>
+                <button class="button" id="addtask" type="button">➕ Add task</button>
+            </div>
+
+            <div id="tasks"></div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="taskModal" hidden>
+        <form class="modal" id="taskForm">
+            <h2>New task</h2>
+
+            <label for="taskNameInput">Task name</label>
+            <input
+                id="taskNameInput"
+                name="taskName"
+                type="text"
+                maxlength="120"
+                placeholder="Example: do the homework"
+                required
+            >
+
+            <label class="checkbox-label">
+                <input id="importantInput" type="checkbox">
+                Important task
+            </label>
+
+            <div class="modal-actions">
+                <button class="button secondary-button" id="cancelAdd" type="button">Cancel</button>
+                <button class="button" type="submit">Add</button>
+            </div>
+        </form>
+    </div>
+
+    <script src="scripts/scipt.js"></script>
+</body>
+</html>
